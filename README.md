@@ -27,36 +27,37 @@ This should show you all your data! You can use an example file to test which ha
 # Features
 
 **Messaging:**
-SMS Messages
-SMS Delivery reports
-SMS mass texts
-MMS Messages
-MMS Delivery reports
-MMS group chats
-MMS to email
-MMS subjects
-SIM used to send message
-Message drafts
-Archived messages
+* SMS Messages
+* SMS Delivery reports
+* SMS mass texts
+* MMS Messages
+* MMS Delivery reports
+* MMS group chats
+* MMS to email
+* MMS subjects
+* SIM used to send message
+* Message drafts
+* Archived messages
 
 **Contacts:**
-Contact names
-Contact phone numbers
-Contact e-mail addresses
-Contact labels
+* Contact names
+* Contact phone numbers
+* Contact e-mail addresses
+* Contact labels
 
 **Email:**
-Inbox
-Outbox / Sent mail
-Attachment previews
-Email headers
+* Inbox
+* Outbox / Sent mail
+* Indication of send failure
+* Attachment previews
+* Email headers
 
 **Phone info:**
-Model name
-Theme used
-Voicemail box
-File paths in Settings (ringtones, carrier logos, etc)
-SIM history (ICCID, carrier name, carrier country)
+* Model name
+* Theme used
+* Voicemail box
+* File paths in Settings (ringtones, carrier logos, etc)
+* SIM history (ICCID, carrier name, carrier country)
 
 # Issues
 
