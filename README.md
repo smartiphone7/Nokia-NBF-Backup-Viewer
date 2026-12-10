@@ -1,7 +1,7 @@
 # Nokia S40 Backup Viewer (.nbf)
 *Disclaimer: AI was used to write this code.*
 
-This HTML program runs in your browser and allows you to view old Nokia Series 40 backup files saved in the .nbf format. This includes text messages (SMS & MMS), emails sent using the default Mail function, phone contacts, phone information and SIM information. 
+This HTML program runs in your browser and allows you to view and export old Nokia Series 40 backup files saved in the .nbf format. This includes text messages (SMS & MMS), emails sent using the default Mail function, phone contacts, phone information and SIM information. 
 
 I have tested this program using a Nokia Asha 210.
 
@@ -23,6 +23,40 @@ After backing up your device, transfer the file from your microSD card to your P
 
 Visit the website linked or download the HTML file from source and import your .nbf file.
 This should show you all your data! You can use an example file to test which has been added to the repository.
+
+# Features
+
+**Messaging:**
+SMS Messages
+SMS Delivery reports
+SMS mass texts
+MMS Messages
+MMS Delivery reports
+MMS group chats
+MMS to email
+MMS subjects
+SIM used to send message
+Message drafts
+Archived messages
+
+**Contacts:**
+Contact names
+Contact phone numbers
+Contact e-mail addresses
+Contact labels
+
+**Email:**
+Inbox
+Outbox / Sent mail
+Attachment previews
+Email headers
+
+**Phone info:**
+Model name
+Theme used
+Voicemail box
+File paths in Settings (ringtones, carrier logos, etc)
+SIM history (ICCID, carrier name, carrier country)
 
 # Issues
 
