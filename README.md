@@ -1,4 +1,4 @@
-# Nokia S40 Backup Viewer (.nbf)
+# Nokia Series 40 Backup Viewer (.nbf)
 *Disclaimer: AI was used to write this code.*
 
 This HTML program runs in your browser and allows you to view and export old Nokia Series 40 backup files saved in the .nbf format. This includes text messages (SMS & MMS), emails sent using the default Mail function, phone contacts, phone information and SIM information. 
