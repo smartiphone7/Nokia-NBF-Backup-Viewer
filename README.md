@@ -51,6 +51,7 @@ This should show you all your data! You can use an example file to test which ha
 * Indication of send failure
 * Attachment previews
 * Email headers
+* Email bodies
 
 **Phone info:**
 * Model name
