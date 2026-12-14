@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -542,7 +542,7 @@ function spaceIntl(d){const cc=ccOf(d);if(!cc)return null;const nsn=d.slice(cc.l
   const g=groupsFor(cc,nsn),out=[];let i=0;for(const k of g){out.push(nsn.slice(i,i+k));i+=k}return"+"+cc+" "+out.join(" ")}
 /* Carrier names only where a public source states the prefix (US issuer ranges). Anything else is shown as country + full ICCID. */
 const ISSUER={};
-for(const [n,l] of [["T-Mobile","8901026 8901160 8901240 8901260 8901490"],["AT&T","8901030 8901150 8901170 8901410 8901560 8901680"],["Verizon","8914004 8914005 8914012 8914480"],["du / Virgin Mobile","8997103"],["e&","8997112"],["Dialog Axiata","8994029"],["TeleTalk","8988004"],["China Mobile","8986080 8986008"],["China Mobile HK","8985212"],["Wana","8921202"],["Maroc Telecom (IAM)","8921201"],["TravelSim",8937204"],["Banglalink","8988039 8988003"],["AKtel","8988002"],["TrueMove H","8966041 8966004 8966002"],["LycaMobile","8919601"],["grameenphone","8988014 8988011 8988001"],["etisalat","8994035"],["Citycell","8988005"],["Warid","8988007"],["ollo","8988009"],["Banglalion WiMAX","8988010"]])for(const k of l.split(" "))ISSUER[k]=n;
+for(const [n,l] of [["T-Mobile","8901026 8901160 8901240 8901260 8901490"],["AT&T","8901030 8901150 8901170 8901410 8901560 8901680"],["Verizon","8914004 8914005 8914012 8914480"],["du / Virgin Mobile","8997103"],["e&","8997112"],["Dialog Axiata","8994029"],["TeleTalk","8988004"],["China Mobile","8986080"],["China Mobile HK","8985212"],["Wana","8921202"],["Maroc Telecom (IAM)","8921201"]])for(const k of l.split(" "))ISSUER[k]=n;
 function simLabelParts(ic){
   let cc=null,r=ic.slice(2);
   if(ic.startsWith("8901")||ic.startsWith("891"))cc="US/Canada";
